@@ -1,0 +1,272 @@
+{
+  "schema": "hermes.workspace.cockpit/v4",
+  "authority_scope": "audit_redacted_metadata",
+  "generated_at": "2026-12-16T05:32:12.666450+00:00",
+  "coverage": "PARTIAL",
+  "sources": [
+    {
+      "id": "audit-source-01",
+      "label": "Источник 01",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.558728+00:00",
+      "rows": 60,
+      "exact_runs": 55,
+      "truncated": true,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-02",
+      "label": "Источник 02",
+      "state": "UNKNOWN",
+      "reason": "WAL_SIDECARS_UNAVAILABLE",
+      "observed_at": null,
+      "rows": null,
+      "exact_runs": null,
+      "truncated": null,
+      "read_mode": null,
+      "query_only": null
+    },
+    {
+      "id": "audit-source-03",
+      "label": "Источник 03",
+      "state": "UNKNOWN",
+      "reason": "WAL_SIDECARS_UNAVAILABLE",
+      "observed_at": null,
+      "rows": null,
+      "exact_runs": null,
+      "truncated": null,
+      "read_mode": null,
+      "query_only": null
+    },
+    {
+      "id": "audit-source-04",
+      "label": "Источник 04",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.560083+00:00",
+      "rows": 0,
+      "exact_runs": 0,
+      "truncated": false,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-05",
+      "label": "Источник 05",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.581465+00:00",
+      "rows": 60,
+      "exact_runs": 49,
+      "truncated": true,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-06",
+      "label": "Источник 06",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.582801+00:00",
+      "rows": 1,
+      "exact_runs": 0,
+      "truncated": false,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-07",
+      "label": "Источник 07",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.584409+00:00",
+      "rows": 2,
+      "exact_runs": 2,
+      "truncated": false,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-08",
+      "label": "Источник 08",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.602430+00:00",
+      "rows": 60,
+      "exact_runs": 57,
+      "truncated": true,
+      "read_mode": "ro",
+      "query_only": true
+    },
+    {
+      "id": "audit-source-09",
+      "label": "Источник 09",
+      "state": "AVAILABLE",
+      "reason": null,
+      "observed_at": "2026-12-16T05:32:12.604284+00:00",
+      "rows": 3,
+      "exact_runs": 3,
+      "truncated": false,
+      "read_mode": "ro",
+      "query_only": true
+    }
+  ],
+  "sources_available": 7,
+  "sources_expected": 9,
+  "primary_available": false,
+  "rows": [],
+  "edges": [],
+  "workspace_rows": [],
+  "knowledge": {
+    "schema": "hermes.workspace.knowledge/v1",
+    "scope": "audit_redacted_metadata",
+    "generated_at": "2026-12-16T05:32:12.665023+00:00",
+    "canon": {
+      "current_revision": 277,
+      "fact_count": 588,
+      "checkpoint_revision": 240,
+      "checkpoint_facts": 507,
+      "archive_revision": 237
+    },
+    "native": [],
+    "staged": {
+      "total": 75,
+      "pass": 1,
+      "reject": 74,
+      "historical_native_count": 111,
+      "promoted": null,
+      "loaded": null
+    },
+    "limits": {
+      "paid_policy": [],
+      "hop_limit": 8,
+      "used_hops": null,
+      "remaining_hops": null,
+      "catalog_model": null,
+      "catalog_context_window": null,
+      "actual_context_used": null,
+      "actual_context_window": null,
+      "actual_spend": null
+    }
+  },
+  "native_readback": {
+    "schema": "hermes.workspace.native-readback/v1",
+    "observed_at": "2026-12-16T05:32:12.666450+00:00",
+    "coverage": "PARTIAL",
+    "available": 7,
+    "expected": 9,
+    "sources": [
+      {
+        "id": "audit-source-01",
+        "label": "Источник 01",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.558728+00:00",
+        "rows": 60,
+        "exact_runs": 55,
+        "truncated": true,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-02",
+        "label": "Источник 02",
+        "state": "UNKNOWN",
+        "reason": "WAL_SIDECARS_UNAVAILABLE",
+        "observed_at": null,
+        "rows": null,
+        "exact_runs": null,
+        "truncated": null,
+        "read_mode": null,
+        "query_only": null
+      },
+      {
+        "id": "audit-source-03",
+        "label": "Источник 03",
+        "state": "UNKNOWN",
+        "reason": "WAL_SIDECARS_UNAVAILABLE",
+        "observed_at": null,
+        "rows": null,
+        "exact_runs": null,
+        "truncated": null,
+        "read_mode": null,
+        "query_only": null
+      },
+      {
+        "id": "audit-source-04",
+        "label": "Источник 04",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.560083+00:00",
+        "rows": 0,
+        "exact_runs": 0,
+        "truncated": false,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-05",
+        "label": "Источник 05",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.581465+00:00",
+        "rows": 60,
+        "exact_runs": 49,
+        "truncated": true,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-06",
+        "label": "Источник 06",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.582801+00:00",
+        "rows": 1,
+        "exact_runs": 0,
+        "truncated": false,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-07",
+        "label": "Источник 07",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.584409+00:00",
+        "rows": 2,
+        "exact_runs": 2,
+        "truncated": false,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-08",
+        "label": "Источник 08",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.602430+00:00",
+        "rows": 60,
+        "exact_runs": 57,
+        "truncated": true,
+        "read_mode": "ro",
+        "query_only": true
+      },
+      {
+        "id": "audit-source-09",
+        "label": "Источник 09",
+        "state": "AVAILABLE",
+        "reason": null,
+        "observed_at": "2026-12-16T05:32:12.604284+00:00",
+        "rows": 3,
+        "exact_runs": 3,
+        "truncated": false,
+        "read_mode": "ro",
+        "query_only": true
+      }
+    ],
+    "fixture_rows_included": false
+  }
+}
